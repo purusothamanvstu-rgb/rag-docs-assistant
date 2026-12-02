@@ -1,3 +1,4 @@
+import re
 import pymupdf as fitz
 from pathlib import Path
 import chromadb
@@ -15,11 +16,28 @@ def load_pdfs(folder="data"):
     return pages
 
 # Step 3.2: Chunk the text
+def clean_text(text):
+    text = re.sub(r"-\n", "", text)          # fix hyphenated line breaks
+    text = re.sub(r"\n{3,}", "\n\n", text)   # collapse excessive blank lines
+    return text.strip()
+
 def chunk_text(text, size=800, overlap=150):
-    chunks, start = [], 0
-    while start < len(text):
-        chunks.append(text[start:start + size])
-        start += size - overlap
+    text = clean_text(text)
+    if not text:
+        return []
+    paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
+    chunks, current = [], ""
+    for para in paragraphs:
+        if len(current) + len(para) + 2 <= size:
+            current = f"{current}\n\n{para}".strip()
+        else:
+            if current:
+                chunks.append(current)
+            # Keep tail overlap from previous chunk if paragraph fits
+            tail = current[-overlap:] if overlap and current else ""
+            current = f"{tail}\n\n{para}".strip() if len(tail) + len(para) <= size else para[:size]
+    if current:
+        chunks.append(current)
     return chunks
 
 def build_chunks(pages, size=800, overlap=150):
