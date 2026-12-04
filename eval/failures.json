@@ -1,0 +1,32 @@
+[
+  {
+    "id": 5,
+    "question": "Which embedding model is recommended in the RAG Project Step-by-Step Guide?",
+    "expected": "BAAI/bge-small-en-v1.5",
+    "got": "I could not find this in the documents."
+  },
+  {
+    "id": 20,
+    "question": "What does the abbreviation CNN stand for in the Smart Fabric Classifier project?",
+    "expected": "Convolutional Neural Network",
+    "got": "I could not find this in the documents."
+  },
+  {
+    "id": 22,
+    "question": "What is the default chunk size used in the chunk_text function?",
+    "expected": "800",
+    "got": "I could not find this in the documents."
+  },
+  {
+    "id": 37,
+    "question": "What is the topic of section 4.1 in the Smart Fabric Classifier Mini Project report?",
+    "expected": "Software and tools",
+    "got": "I could not find this in the documents."
+  },
+  {
+    "id": 52,
+    "question": "Which fabric class has the most misclassified images in the smart fabric classifier error analysis?",
+    "expected": "Cotton",
+    "got": "I could not find this in the documents."
+  }
+]

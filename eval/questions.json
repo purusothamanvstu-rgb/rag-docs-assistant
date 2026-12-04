@@ -1,0 +1,404 @@
+[
+  {
+    "id": 1,
+    "question": "What is the test split accuracy reported for ConvNeXt-Tiny in the Smart Fabric Classifier report?",
+    "answer": "78.5% (172 of 219 images) and 80.8% (177 of 219 images, 95% CI: 75.1-85.5%)",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 50,
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "What are the bin purities without the flag for Cotton, Denim, Polyester, and Silk in the confusion matrix?",
+    "answer": "Cotton: 80.4%, Denim: 91.8%, Polyester: 63.1%, Silk: 81.0%",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 57,
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "What is the overall accuracy on accepted pieces when the manual review bin and a confidence threshold of 0.80 are used?",
+    "answer": "90.4%",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 57,
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "Which GPIO pins of the ESP32 are connected to the APR33A3 voice playback module?",
+    "answer": "GPIO 25, 26, 27, and 32",
+    "source": "Gunna Mini project report.pdf",
+    "page": 36,
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "Which embedding model is recommended in the RAG Project Step-by-Step Guide?",
+    "answer": "BAAI/bge-small-en-v1.5",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 3,
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "Which cross-encoder model is used for re-ranking in Phase 4 of the RAG guide?",
+    "answer": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "What chunk sizes are recommended to compare in the Phase 6 evaluation experiments?",
+    "answer": "400, 800, and 1200 characters",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "What is the difference between bi-encoder retrieval and cross-encoder re-ranking according to the RAG guide?",
+    "answer": "Bi-encoder search is fast but approximate, whereas a cross-encoder reads the question and chunk together so it ranks more accurately at the cost of added latency.",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 7,
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "What is the battery capacity in mAh of the Smart Glove?",
+    "answer": "",
+    "source": "",
+    "page": 0,
+    "answerable": false
+  },
+  {
+    "id": 10,
+    "question": "What was the total manufacturing cost in USD for the washroom odor detection prototype?",
+    "answer": "",
+    "source": "",
+    "page": 0,
+    "answerable": false
+  },
+  {
+    "id": 11,
+    "question": "How many epochs was ResNet-152 trained on the textile dataset?",
+    "answer": "",
+    "source": "",
+    "page": 0,
+    "answerable": false
+  },
+  {
+    "id": 12,
+    "question": "What cloud AWS EC2 instance type was used to host the final fabric classifier?",
+    "answer": "",
+    "source": "",
+    "page": 0,
+    "answerable": false
+  },
+  {
+    "id": 13,
+    "question": "Who won the 2022 FIFA World Cup?",
+    "answer": "",
+    "source": "",
+    "page": 0,
+    "answerable": false
+  }
+  ,
+  {
+    "id": 14,
+    "question": "Which hosting platform offers the easiest public demo for Hugging Face Spaces by supporting Streamlit or Docker?",
+    "answer": "Hugging Face Spaces",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 9,
+    "answerable": true
+  },
+  {
+    "id": 15,
+    "question": "What two optimization techniques does Apache Pig apply to achieve fast execution?",
+    "answer": "Predicate Pushdown and Projection Pushdown",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 25,
+    "answerable": true
+  },
+  {
+    "id": 16,
+    "question": "What is the best use case for the Avro file format according to the Hive and Pig Latin unit?",
+    "answer": "Frequent schema changes and Kafka streaming",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "id": 17,
+    "question": "What replacement should be made to use the Parquet format instead of ORC in Hive?",
+    "answer": "Simply replace STORED AS ORC with STORED AS PARQUET.",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "id": 18,
+    "question": "Which standalone model was selected for final deployment in the Smart Fabric Classifier project after model ensembling and test-time augmentation provided no reliable gain?",
+    "answer": "ConvNeXt-Tiny",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 57,
+    "answerable": true
+  },
+  {
+    "id": 19,
+    "question": "What is the name of Apache Pig's built-in interactive command-line shell used for writing and executing Pig Latin statements one line at a time?",
+    "answer": "Grunt",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 31,
+    "answerable": true
+  },
+  {
+    "id": 20,
+    "question": "What does the abbreviation CNN stand for in the Smart Fabric Classifier project?",
+    "answer": "Convolutional Neural Network",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "id": 21,
+    "question": "What microcontroller is used in the Smart Glove for Sign Language to Speech Conversion project?",
+    "answer": "ESP32 microcontroller",
+    "source": "Gunna Mini project report.pdf",
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "id": 22,
+    "question": "What is the default chunk size used in the chunk_text function?",
+    "answer": "800",
+    "source": "RAG_Project_Step_by_Step_Guide(Google AI studio).pdf",
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "id": 23,
+    "question": "What techniques did Sabeenian, Paramasivam, and Dinesh use to locate defects in handloom cottage silk fabrics?",
+    "answer": "MRMRFM and MRCSF, and later image processing techniques",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 18,
+    "answerable": true
+  },
+  {
+    "id": 24,
+    "question": "How many types of textile fibre does the FabricNet architecture identify from surface images alone?",
+    "answer": "50 types of textile fibre",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 16,
+    "answerable": true
+  },
+  {
+    "id": 25,
+    "question": "What are the dimensions to which every image is resized during the image preprocessing stage?",
+    "answer": "256 \u00d7 256 pixels",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 23,
+    "answerable": true
+  },
+  {
+    "id": 26,
+    "question": "Which execution engines are supported by the systems described in the excerpt?",
+    "answer": "MapReduce, Apache Tez, and Apache Spark.",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 46,
+    "answerable": true
+  },
+  {
+    "id": 28,
+    "question": "In the Gunna Mini project, how many gestures are recognized by the system?",
+    "answer": "Four gestures are recognized.",
+    "source": "Gunna Mini project report.pdf",
+    "page": 36,
+    "answerable": true
+  },
+  {
+    "id": 31,
+    "question": "What storage type and organizational structure does the Parquet file format use?",
+    "answer": "Parquet is a column-oriented, binary format that organizes data into Row Groups, Column Chunks, and Pages, with metadata stored in the file footer.",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 10,
+    "answerable": true
+  },
+  {
+    "id": 32,
+    "question": "What test accuracy did the ConvNeXt-Tiny model achieve in the smart fabric classifier project?",
+    "answer": "78.5%",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 55,
+    "answerable": true
+  },
+  {
+    "id": 33,
+    "question": "Which compression method is used for the metadata header in a row group?",
+    "answer": "Run-Length Encoding (RLE)",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 15,
+    "answerable": true
+  },
+  {
+    "id": 35,
+    "question": "What is the approximate angular range from the vertical axis for the fourth condition where the Z-axis is pointing downward with a Z-axis value less than -6 m/s\u00b2?",
+    "answer": "About 52 degrees.",
+    "source": "Gunna Mini project report.pdf",
+    "page": 56,
+    "answerable": true
+  },
+  {
+    "id": 36,
+    "question": "Which researchers reviewed deep learning-based fabric defect detection for industrial fabrics?",
+    "answer": "Li et al.",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 18,
+    "answerable": true
+  },
+  {
+    "id": 37,
+    "question": "What is the topic of section 4.1 in the Smart Fabric Classifier Mini Project report?",
+    "answer": "Software and tools",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 6,
+    "answerable": true
+  },
+  {
+    "id": 38,
+    "question": "What is the return type of the AVG(bag) evaluation function in Pig Latin?",
+    "answer": "double",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 35,
+    "answerable": true
+  },
+  {
+    "id": 39,
+    "question": "What common mistake should be avoided regarding API keys and copyrighted PDFs in a repository?",
+    "answer": "Pushing API keys or copyrighted PDFs to a public repo.",
+    "source": "RAG_Project_Step_by_Step_Guide(Google AI studio).pdf",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "id": 40,
+    "question": "What feature does the factory web interface offer for exporting classification data?",
+    "answer": "A comma-separated values download",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 33,
+    "answerable": true
+  },
+  {
+    "id": 41,
+    "question": "What is a common mistake to avoid regarding API keys in a public repository?",
+    "answer": "Pushing API keys to a public repo.",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "id": 42,
+    "question": "Which company developed Apache Hive in 2008?",
+    "answer": "Facebook",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 46,
+    "answerable": true
+  },
+  {
+    "id": 43,
+    "question": "What two output categories does the automated washroom condition monitoring system use to classify the overall condition?",
+    "answer": "GOOD or BAD",
+    "source": "MINI Report Final.pdf",
+    "page": 54,
+    "answerable": true
+  },
+  {
+    "id": 44,
+    "question": "What core advantage does Pig Latin provide compared to writing Java MapReduce?",
+    "answer": "It replaces about 200 lines of Java MapReduce boilerplate with about 10 lines of Pig Latin.",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 20,
+    "answerable": true
+  },
+  {
+    "id": 46,
+    "question": "What is the calculated value for the F1-Score?",
+    "answer": "89.72%",
+    "source": "MINI Report Final.pdf",
+    "page": 51,
+    "answerable": true
+  },
+  {
+    "id": 47,
+    "question": "What is the focus of the research paper authored by Ismail MF, Mohd Daud S, Mohamad M, and Najib MS published in 2026?",
+    "answer": "Investigation and classification of unpleasant odor in restroom using intelligent signal processing technique.",
+    "source": "MINI Report Final.pdf",
+    "page": 60,
+    "answerable": true
+  },
+  {
+    "id": 50,
+    "question": "What microcontroller is used as the main processing unit in the Smart Glove for Sign Language to Speech Conversion system?",
+    "answer": "ESP32",
+    "source": "Gunna Mini project report.pdf",
+    "page": 45,
+    "answerable": true
+  },
+  {
+    "id": 51,
+    "question": "What are the five sensor parameters used as input features in the dataset preparation for the washroom condition machine-learning model?",
+    "answer": "MQ135, MQ-2, MQ-3, temperature, and humidity",
+    "source": "MINI Report Final.pdf",
+    "page": 44,
+    "answerable": true
+  },
+  {
+    "id": 52,
+    "question": "Which fabric class has the most misclassified images in the smart fabric classifier error analysis?",
+    "answer": "Cotton",
+    "source": "Smart_Fabric_Classifier_Mini_Project_report_v16.pdf",
+    "page": 49,
+    "answerable": true
+  },
+  {
+    "id": 53,
+    "question": "What classification accuracy and F1-score were achieved by the proposed Random Forest model?",
+    "answer": "89.67% accuracy and 89.72% F1-score",
+    "source": "MINI Report Final.pdf",
+    "page": 33,
+    "answerable": true
+  },
+  {
+    "id": 54,
+    "question": "Which authors published the work titled 'Metal oxide-based gas sensor array for VOCs determination in complex mixtures using machine learning' in 2024?",
+    "answer": "Singh S, Sajana S, Varma P, Sreelekha G, Adak C, Shukla RP, et al.",
+    "source": "MINI Report Final.pdf",
+    "page": 57,
+    "answerable": true
+  },
+  {
+    "id": 56,
+    "question": "How is faithfulness, or the hallucination rate, measured according to the evaluation metrics?",
+    "answer": "By asking a judge LLM for each answer whether every claim is supported by the context, with the hallucination rate calculated as the number of 'No' responses divided by the total.",
+    "source": "RAG_Project_Step_by_Step_Guide.pdf",
+    "page": 8,
+    "answerable": true
+  },
+  {
+    "id": 57,
+    "question": "What is the primary use case for Pig Latin running in MapReduce Mode (-x mapreduce)?",
+    "answer": "Production Big Data processing",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 33,
+    "answerable": true
+  },
+  {
+    "id": 58,
+    "question": "Which Pig Latin operator is used to write a final relation to a specified directory on HDFS and triggers MapReduce execution?",
+    "answer": "STORE",
+    "source": "Unit 5 - Hive and Pig Latin.pdf",
+    "page": 34,
+    "answerable": true
+  }
+
+]
