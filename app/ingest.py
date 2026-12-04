@@ -5,6 +5,7 @@ from pathlib import Path
 import chromadb
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
+import hashlib
 
 load_dotenv()
 
@@ -125,6 +126,19 @@ def build_chunks(pages, size=800, overlap=120, folder="data"):
 EMB_NAME = "BAAI/bge-small-en-v1.5"
 embedder = SentenceTransformer(EMB_NAME)
 client = chromadb.PersistentClient(path="chroma_db")
+
+def file_sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(8192), b""):
+            h.update(block)
+    return h.hexdigest()
+
+def source_exists(file_hash, collection="docs"):
+    col = client.get_or_create_collection(collection)
+    existing = col.get(where={"file_hash": file_hash}, limit=1)
+    return len(existing["ids"]) > 0
+
 
 def index_chunks(chunks, collection="docs"):
     col = client.get_or_create_collection(
